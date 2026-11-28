@@ -4,7 +4,7 @@ Organic pilot for the Lokahi Connect organization accounts. Stephanie approves r
 
 ## Week 1 · Facebook · Try a word investigation
 
-“We play the song.” “We replay the song.” Which sentence tells you someone has already heard it? What did adding **re** change?
+“We play the song.” “We replay the song.” Which sentence tells you we play it again? What did adding **re** change?
 
 Try the question together. Let each person point to the part of the word that helped them decide. If you’d like to explore how this kind of investigation could fit your learner, bring a reading or writing question to a free 30-minute online consultation with Lokahi Connect.
 
@@ -12,9 +12,9 @@ https://www.lokahiconnect.org/services.html?utm_source=facebook&utm_medium=organ
 
 ## Week 1 · LinkedIn · Educator referrals
 
-When a family asks what online literacy support looks like, it helps to have an example. Lokahi Connect’s free guide follows a learner investigating a short written request and deciding how to reply. Share it with a family weighing remote support. They can also request a free conversation about their goals and session availability.
+When a family asks where to find individual online reading or writing support, you can share Lokahi Connect’s consultation page. A parent or adult learner can bring one question to a free 30-minute conversation with an educational therapist and ask about current availability.
 
-https://www.lokahiconnect.org/online-structured-literacy.html?utm_source=linkedin&utm_medium=organic_social&utm_campaign=remote_literacy&utm_content=guide
+https://www.lokahiconnect.org/services.html?utm_source=linkedin&utm_medium=organic_social&utm_campaign=remote_literacy&utm_content=educator_referral
 
 ## Week 2 · Facebook · Family questions
 
