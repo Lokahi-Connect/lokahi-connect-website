@@ -172,9 +172,13 @@ for (const text of ['id="leadership"', 'id="our-story"', 'Founder and Executive 
 }
 
 const services = contents.get('services.html') ?? '';
-for (const text of ['https://airtable.com/appEDbkXoKtlrJPSR/pagRy0ILKrkFzxKR2/form', 'mailto:stephanie@lokahiconnect.org', 'privacy.html#service-inquiries', 'No account is needed', 'Services may be available upon request.', 'Free 30-minute consultation', 'id="service-signup"']) {
+for (const text of ['https://airtable.com/appEDbkXoKtlrJPSR/pagRy0ILKrkFzxKR2/form', 'mailto:stephanie@lokahiconnect.org', 'privacy.html#service-inquiries', 'No account is needed', 'Services may be available upon request.', 'id="service-signup"']) {
   check(services.includes(text), `Services contact route or scope is missing: ${text}`);
 }
+// Require the offer in a heading rather than in metadata or an exact-case string.
+const serviceHeadings = [...services.replace(/<!--[\s\S]*?-->/g, '').matchAll(/<h([1-6])\b[^>]*>([\s\S]*?)<\/h\1\s*>/gi)];
+check(serviceHeadings.some(([, , heading]) => /\bfree\s+30-minute\s+consultation\b/i.test(heading.replace(/<[^>]*>/g, ''))),
+  'Services must identify the free 30-minute consultation in a heading');
 check(!/<form\b/i.test(services), 'Services must link to the reviewed hosted form, not collect a second set of answers');
 check(!/services-contact\.js/.test(services), 'Services must not load the retired email-preparation handler');
 
