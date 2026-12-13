@@ -46,7 +46,8 @@ def crawl(root):
 
     consultation = ORIGIN + '/services.html'
     guide = ORIGIN + '/online-structured-literacy.html'
-    for required in (consultation, guide):
+    dyslexia = ORIGIN + '/dyslexia.html'
+    for required in (consultation, guide, dyslexia):
         if required not in listed:
             errors.append(f'Remote literacy page missing from sitemap: {required}')
 
@@ -57,6 +58,8 @@ def crawl(root):
     while queue:
         url = queue.popleft()
         route = urlsplit(url).path
+        if url in listed and not robots.can_fetch('bingbot', url):
+            errors.append(f'{route} is blocked for Bing by robots.txt')
         if not robots.can_fetch('Googlebot', url):
             if url in listed:
                 errors.append(f'{route} is blocked by robots.txt')
@@ -93,7 +96,7 @@ def crawl(root):
                 if target not in seen:
                     seen.add(target)
                     queue.append(target)
-        if url in (HOME, guide) and consultation not in destinations:
+        if url in (HOME, guide, dyslexia) and consultation not in destinations:
             errors.append(f'{route} needs a crawlable link to the consultation page')
         if url == consultation:
             if 'https://airtable.com/appEDbkXoKtlrJPSR/pagRy0ILKrkFzxKR2/form' not in destinations:
